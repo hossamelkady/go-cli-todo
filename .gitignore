@@ -1,0 +1,5 @@
+# the compiled program
+/todo
+/todo.exe
+# your own task list
+todos.json
